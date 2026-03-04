@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Simulasi Lampu Taman Fuzzy</title>
+
+<script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+
+<style>
+
+body{
+margin:0;
+font-family:Segoe UI;
+background:#0a192f;
+color:white;
+transition:background 0.8s;
+}
+
+.container{
+display:flex;
+height:100vh;
+}
+
+
+.left{
+
+width:35%;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+}
+
+.left h1{
+font-size:34px;
+text-align:center;
+}
+
+
+.lamp{
+
+width:140px;
+height:140px;
+border-radius:50%;
+background:#333;
+margin-top:40px;
+transition:0.4s;
+}
+
+.lamp.terang{
+background:#ffd700;
+box-shadow:0 0 120px #ffd700;
+}
+
+.lamp.redup{
+background:#ffcc66;
+box-shadow:0 0 40px #ffcc66;
+}
+
+.lamp.mati{
+background:#333;
+box-shadow:none;
+}
+
+#status-lampu{
+margin-top:10px;
+color:#64ffda;
+}
+
+
+#info{
+
+margin-top:20px;
+background:#112240;
+padding:15px;
+border-radius:10px;
+width:220px;
+}
+
+
+.right{
+width:65%;
+padding:40px;
+background:#112240;
+}
+
+#chart{
+width:100%;
+height:520px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left">
+
+<h1>Simulasi Lampu Taman Otomatis</h1>
+
+<div id="lampu" class="lamp mati"></div>
+
+<p id="status-lampu">Lampu Mati</p>
+
+<div id="info">
+Arahkan kursor pada grafik
+</div>
+
+</div>
+
+<div class="right">
+
+<div id="chart"></div>
+
+</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
